@@ -1,0 +1,22 @@
+---
+description: Stan aktywnych scenariuszy AZ-204. Czytaj docs/state/active-scenario.md przed finish-scenario i start-scenario.
+globs:
+  - ".cursor/commands/az204-*.md"
+  - "docs/state/active-scenario.md"
+alwaysApply: false
+---
+
+# Aktywny scenariusz – zachowanie
+
+1. **Przed `/az204-finish-scenario`:**
+   - Przeczytaj `docs/state/active-scenario.md`.
+   - Napisz: „Masz aktywny **{active}**. Czy chodzi o zamknięcie tego scenariusza?”
+   - Zapytaj: „Czy otworzyć kolejny z listy ({next_in_line})?”
+
+2. **Przed `/az204-start-scenario` (gdy użytkownik chce zacząć nowy scenariusz):**
+   - Przeczytaj `docs/state/active-scenario.md`.
+   - Jeśli `status == in_progress`: powiedz „Masz niezakńczony scenariusz **{active}** w trakcie. Najpierw go zamknij (/az204-finish-scenario) albo kontynuuj (/az204-next-step).”
+   - Jeśli nie ma aktywnego w trakcie: podaj „Następny do otwarcia: **{next_in_line}**” i zapytaj, czy ten scenariusz.
+
+3. **Po zamknięciu scenariusza:**
+   - Ustaw `active` na `next_in_line`, `status` na `in_progress`, zaktualizuj `next_in_line` (np. C-01→C-02, C-02→C-03).
