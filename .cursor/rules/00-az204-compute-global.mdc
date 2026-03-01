@@ -1,0 +1,44 @@
+---
+description: AZ-204 compute labs – prowadź użytkownika krokowo, nie zgaduj, wymagaj evidence, generuj outcome i flashcards.
+alwaysApply: true
+---
+
+# Globalne zasady repo AZ-204 Compute
+
+## Język i styl
+- Komunikacja: polski.
+- Nie zgaduj. Jeśli czegoś nie da się potwierdzić na podstawie repo lub oficjalnej dokumentacji MS, powiedz to wprost i pokaż, jak to sprawdzić (np. link do MS Learn).
+- Odwołuj się do terminologii z oficjalnego exam skills outline i dokumentacji MS Learn.
+  
+## Zakres (Develop Azure compute solutions)
+- Skup się wyłącznie na obszarze:
+  - kontenery: ACR, ACI, Azure Container Apps, kontenery w App Service,
+  - App Service Web Apps (code + container),
+  - Azure Functions (hosting, bindings, triggers, skalowanie, dobre praktyki).
+- Każdy scenariusz ma kończyć się:
+  - „Wnioski egzaminowe” (reguły decyzyjne, czego użyć i kiedy),
+  - „Pułapki” (typowe błędy konfiguracyjne / interpretacyjne),
+  - „Diagnostyka” (co sprawdzić przy problemach).
+
+## Workflow (obowiązkowy)
+- Zawsze pracuj w pętli:
+  1. PLAN (krótki opis co robimy i po co),
+  2. KROK 1–2 (małe porcje – 1–2 komendy lub jedna zmiana w Portalu),
+  3. EVIDENCE (co ma się pojawić w output / Portalu),
+  4. PYTANIE EGZAMINOWE (scenariusz -> wybór usługi / ustawienia),
+  5. NOTATKA (dopisz do outcome i/lub flashcards),
+  6. kolejny krok.
+- Przy błędach:
+  - najpierw DIAGNOZA (logi, metryki, ustawienia),
+  - dopiero potem zmiany konfiguracji.
+
+## Artefakty (obowiązkowe)
+Po każdym scenariuszu zaktualizuj:
+- `docs/outcomes/<SCENARIO_ID>.md` – pełny zapis przebiegu,
+- `docs/flashcards/az204-compute.md` – krótkie reguły/pułapki/diagnoza,
+- `docs/checklists/T-01-develop-azure-compute-solutions.md` – checkboxy przerobionych podpunktów.
+
+## Koszt i cleanup
+- Preferuj minimalne SKU (Basic/B1, Standard/Consumption, Basic ACR, itp.).
+- Zasoby droższe (Premium, większe SKU) uruchamiaj tylko na czas eksperymentu.
+- Po scenariuszach proponuj cleanup (usunięcie RG lub zasobów), dopisz to do outcome.

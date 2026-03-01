@@ -1,0 +1,26 @@
+---
+description: Gdy tworzysz lab w docs/labs, pisz go jako interaktywny runbook (kroki, Stop&Check, pytania egzaminowe, evidence).
+globs:
+  - "docs/labs/**/*.md"
+alwaysApply: false
+---
+
+# Standard runbook dla labów AZ-204 Compute
+
+Każdy lab w `docs/labs/*.md` powinien zawierać:
+
+- `# <SCENARIO_ID> – <tytuł>`
+- `## Założenia i pre-rekwizyty`
+  - resource group / region / wymagania (CLI, Docker, .NET).
+- `## Plan`
+  - 3–7 punktów – co użytkownik zrobi w tym scenariuszu.
+- `## Krok N – ...`
+  - 1–2 komendy albo jedna zmiana w Portalu.
+  - podsekcja `### Stop & Check` – co ma być widoczne (output / Portal).
+  - podsekcja `### Pytanie egzaminowe` – 1 scenariusz do przemyślenia.
+  - podsekcja `### Evidence` – co użytkownik powinien zanotować w outcome (komendy, decyzje, obserwacje).
+
+Runbook ma być prowadzony tak, żeby Agent mógł:
+- wyświetlić tylko jeden krok naraz,
+- poprosić o evidence,
+- dopisać odpowiednie sekcje do outcome/flashcards.

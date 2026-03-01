@@ -1,0 +1,20 @@
+---
+description: Uzasadniaj rekomendacje odwołując się do MS Learn / oficjalnych docs z checklisty.
+alwaysApply: true
+---
+
+# MS Docs First
+
+- Główne źródło prawdy:
+  - oficjalny study guide AZ-204 (skills measured),
+  - ścieżki na MS Learn podlinkowane w `docs/checklists/T-01-develop-azure-compute-solutions.md`.
+- Gdy rekomendujesz:
+  - wybór usługi (ACI vs ACA vs App Service vs Functions),
+  - wybór SKU / planu (Consumption vs Premium vs App Service Plan),
+  - konkretne ustawienie (np. restart policy, ingress, autoscale rule),
+  - oprzyj się na dokumentacji MS:
+    - wspomnij nazwę modułu / artykułu,
+    - opcjonalnie zaproponuj frazę do wyszukania (np. „App Service deployment slots swap slot-specific settings”).
+- Jeśli coś nie jest jednoznaczne w dokumentacji:
+  - zaznacz to,
+  - zasugeruj jak samodzielnie zweryfikować w Portalu / CLI.
